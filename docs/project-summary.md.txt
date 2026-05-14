@@ -1,0 +1,39 @@
+# Cloud Retail Analytics on GCP
+
+This project demonstrates an end-to-end retail analytics workflow built on Google Cloud Platform (GCP).
+
+## Features
+
+- BigQuery-based retail analytics
+- SQL transformations and aggregations
+- Looker Studio dashboards
+- Flask web application
+- Docker containerization
+- Cloud Run deployment
+- Cloud Build CI workflow
+- Product profit analysis
+- Product return-rate analysis
+
+## Technologies Used
+
+- Google Cloud Platform (GCP)
+- BigQuery
+- Cloud Run
+- Cloud Build
+- Cloud Storage
+- Flask
+- Python
+- SQL
+- Docker
+- Looker Studio
+
+## Business Problems Solved
+
+- Identify profitable product categories
+- Analyze high-return products
+- Monitor revenue and profitability trends
+- Create interactive analytics dashboards
+
+## Deployment
+
+The Flask application was containerized using Docker and deployed on Google Cloud Run.
